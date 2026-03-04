@@ -56,7 +56,7 @@ Les résultats sont présentés à l’utilisateur sous forme de tableau récapi
 # 2. Modèle de données
 
 ## Diagramme entités-relations
-![MCD](MCD.png)
+![MCD](MCD.PNG)
 
 ## 3. Difficultés réelles et solutions proposées
 
